@@ -3434,6 +3434,15 @@
         "url": "https://www.youtube.com/channel/UCMUnInmOkrWN4gof9KlhNmQ",
         "videos": [
             {
+                "title": "PHP大騷動 | 老高與小茉 Mr & Mrs Gao",
+                "link": "https://www.youtube.com/watch?v=HtIQ_V1dMqU",
+                "thumbnail": "https://img.youtube.com/vi/HtIQ_V1dMqU/mqdefault.jpg",
+                "duration": "",
+                "published": "4小时前",
+                "embed_url": "https://www.youtube.com/embed/HtIQ_V1dMqU",
+                "is_today": false
+            },
+            {
                 "title": "【最長影片】1小時講完《奧德賽》完整版 | 老高與小茉 Mr & Mrs Gao",
                 "link": "https://www.youtube.com/watch?v=Z5L6hwVWWFg",
                 "thumbnail": "https://img.youtube.com/vi/Z5L6hwVWWFg/mqdefault.jpg",
@@ -3443,7 +3452,7 @@
                 "is_today": false
             },
             {
-                "title": "第二名 | 老高與小茉 Mr & Mrs Gao",
+                "title": "第二名，鏡像生命 | 老高與小茉 Mr & Mrs Gao",
                 "link": "https://www.youtube.com/watch?v=SHWjQrGb3MQ",
                 "thumbnail": "https://img.youtube.com/vi/SHWjQrGb3MQ/mqdefault.jpg",
                 "duration": "",
@@ -3512,15 +3521,6 @@
                 "duration": "",
                 "published": "2025年12月24日",
                 "embed_url": "https://www.youtube.com/embed/B51v9kJQuKo",
-                "is_today": false
-            },
-            {
-                "title": "【庫存影片】百慕大三角（拍攝於2022年2月，由於特殊原因封存至今） | 老高與小茉 Mr & Mrs Gao",
-                "link": "https://www.youtube.com/watch?v=ESObIvXrKZI",
-                "thumbnail": "https://img.youtube.com/vi/ESObIvXrKZI/mqdefault.jpg",
-                "duration": "",
-                "published": "2025年11月12日",
-                "embed_url": "https://www.youtube.com/embed/ESObIvXrKZI",
                 "is_today": false
             }
         ],
